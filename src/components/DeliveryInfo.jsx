@@ -35,7 +35,7 @@ export default function DeliveryInfo() {
               </div>
               <h3 className="text-xl font-bold">Zone couverte</h3>
               <p className="mt-3 leading-7 text-white/85">
-                Livraison à <strong>Yassa, Douala</strong>, avec une communication
+                Livraison à <strong>Douala</strong>, avec une communication
                 claire sur la zone desservie.
               </p>
             </div>

@@ -10,7 +10,7 @@ export default function About() {
           <SectionTitle
             badge="L’univers Deliza"
             title="Une marque gourmande, locale et accueillante"
-            text="Deliza met en avant des crêpes et gaufres livrées avec soin à Yassa, Douala. Le site doit inspirer confiance, donner faim et transformer la visite en commande."
+            text="Deliza met en avant des crêpes et gaufres livrées avec soin à Douala. Le site doit inspirer confiance, donner faim et transformer la visite en commande."
             align="left"
           />
         </Reveal>
@@ -49,7 +49,7 @@ export default function About() {
               </div>
               <h3 className="text-xl font-bold text-deliza-text">Livraison ciblée</h3>
               <p className="mt-2 leading-7 text-deliza-soft">
-                Le message est clair : Deliza livre à Yassa, Douala, sans confusion
+                Le message est clair : Deliza livre à Douala, sans confusion
                 avec un service sur place.
               </p>
             </div>

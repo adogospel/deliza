@@ -11,7 +11,7 @@ export default function Hero() {
         <div>
           <Reveal>
             <span className="inline-flex rounded-full border border-[#E8D9D4] bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#7B2013] shadow-sm">
-              Livraison uniquement • Yassa, Douala
+              Livraison uniquement • Douala
             </span>
           </Reveal>
 

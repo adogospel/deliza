@@ -33,7 +33,7 @@ export default function Footer() {
           </div>
 
           <p className="mt-5 max-w-md leading-7 text-white/70">
-            Des crêpes et gaufres gourmandes livrées à Yassa, Douala, avec une
+            Des crêpes et gaufres gourmandes livrées à Douala, avec une
             commande simple et rapide sur WhatsApp.
           </p>
 
@@ -85,7 +85,7 @@ export default function Footer() {
           <div className="mt-5 space-y-4 text-white/70">
             <div className="flex items-start gap-3">
               <MapPin size={18} className="mt-1 text-[#E5394A]" />
-              <span>Yassa, Douala, Cameroun</span>
+              <span>Douala, Cameroun</span>
             </div>
 
             <div className="flex items-start gap-3">
